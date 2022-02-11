@@ -53,6 +53,13 @@ At this point, in any other Notebook, you can use the info (and therefore the pa
 repo = connection.get_repository(key=database_name)
 ```
 
+### Read data from ADWH
+
+```
+customers_df = DatasetFactory.open(connector.uri, format="sql", table=query)
+```
+Where query is a valid SQL query
+
 ### Example:
 
 https://github.com/luigisaetta/data-science-bp/blob/main/test_adwh_conn.ipynb
