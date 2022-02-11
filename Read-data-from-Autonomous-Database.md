@@ -1,0 +1,20 @@
+## Read Data from Autonomous Database
+
+Basically, there are two important and a little bit complicated things to manage:
+* How to manage secrets (the password)
+* How to manage the Wallet
+
+To manage in a secure way the password (to connect to ADWH) we have two options:
+1. To handle it locally in a repository
+3. To use a Vault
+
+In this first note, I'll describe, with some details, the option n.1
+
+Steps:
+1. Download the Wallet from the ADWH administrator page
+2. Upload the wallet inside the Notebook
+3. Create a repository
+4. Store credentials inside the repository
+5. Upload the wallet content to the repository
+6. Check the connection uri
+7. Use the DatasetFactory to connect to the DB
