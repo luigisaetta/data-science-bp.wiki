@@ -10,12 +10,14 @@ To manage in a secure way the password (to connect to ADWH) we have two options:
 
 In this first note, I'll describe, with some details, the option n.1
 
-Steps:
+### Steps:
 1. Download the Wallet from the ADWH administrator page
 2. Upload the wallet inside the Notebook
 3. Create a repository
 4. Store credentials inside the repository
 5. Upload the wallet content to the repository
+
+
 6. Check the connection uri
 7. Use the DatasetFactory to connect to the DB
 
