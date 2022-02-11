@@ -22,7 +22,12 @@ In this first note, I'll describe, with some details, the option n.1
 7. Use the DatasetFactory to connect to the DB
 
 ### Create a repository
-Using a repository you can store the password to connect to the DB schema locally, without using a Vault, in encrypted form
+Using a repository you can store the password to connect to the DB schema locally, without using a Vault, in a way that not show the pwd inside any Notebook
+
+To use a repository you need these two imports
+
+`from ads.database import connection`
+`from ads.database.connection import Connector`
 
 ### Example
 
