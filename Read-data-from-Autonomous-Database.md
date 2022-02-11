@@ -31,6 +31,22 @@ from ads.database import connection`
 from ads.database.connection import Connector`
 ```
 
+Then, in a Notebook only used to setup the repository, create a dictionary
+
+```
+credential = {'database_name': 'dbtst1_medium',
+             'username': 'DEMO1',
+             'password': 'xyz',
+             'database_type':'oracle'}
+```
+and, finally, store everything inside the repository
+
+```
+database_name = "dbtst1_medium"
+
+connection.update_repository(key=database_name, value=credential)
+```
+
 ### Example
 
 https://github.com/luigisaetta/data-science-bp/blob/main/test_adwh_conn.ipynb
