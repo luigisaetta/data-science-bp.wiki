@@ -65,6 +65,8 @@ where xyz is the password and dbst1_medium is the connection string, resolved in
 ### Read data from ADWH
 
 ```
+from ads.dataset.factory import DatasetFactory
+
 customers_df = DatasetFactory.open(connector.uri, format="sql", table=query)
 ```
 Where query is a valid SQL query
