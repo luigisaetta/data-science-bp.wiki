@@ -26,8 +26,10 @@ Using a repository you can store the password to connect to the DB schema locall
 
 To use a repository you need these two imports
 
-`from ads.database import connection`
-`from ads.database.connection import Connector`
+```
+from ads.database import connection`
+from ads.database.connection import Connector`
+```
 
 ### Example
 
