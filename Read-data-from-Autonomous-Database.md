@@ -21,6 +21,9 @@ In this first note, I'll describe, with some details, the option n.1
 6. Check the connection uri
 7. Use the DatasetFactory to connect to the DB
 
-Example
+### Create a repository
+Using a repository you can store the password to connect to the DB schema locally, without using a Vault, in encrypted form
+
+### Example
 
 https://github.com/luigisaetta/data-science-bp/blob/main/test_adwh_conn.ipynb
