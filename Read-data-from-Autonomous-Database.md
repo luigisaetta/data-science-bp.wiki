@@ -27,11 +27,11 @@ Using a repository you can store the password to connect to the DB schema locall
 To use a repository you need these two imports
 
 ```
-from ads.database import connection`
-from ads.database.connection import Connector`
+from ads.database import connection
+from ads.database.connection import Connector
 ```
 
-Then, in a Notebook only used to setup the repository, create a dictionary
+Then, in a Notebook only used to set up the repository, create a dictionary
 
 ```
 credential = {'database_name': 'dbtst1_medium',
@@ -47,7 +47,7 @@ database_name = "dbtst1_medium"
 connection.update_repository(key=database_name, value=credential)
 ```
 
-At this point, in any other Notebook you can use the info (and therefore the password stored inside the repository, using
+At this point, in any other Notebook, you can use the info (and therefore the password stored inside the repository, using
 
 ```
 repo = connection.get_repository(key=database_name)
