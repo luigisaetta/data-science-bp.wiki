@@ -53,6 +53,15 @@ At this point, in any other Notebook, you can use the info (and therefore the pa
 repo = connection.get_repository(key=database_name)
 ```
 
+### Connection URI
+At this point, it is useful to chek that the connection URI has this format
+
+```
+oracle+cx_oracle://DEMO1:xyz::@dbtst1_medium
+```
+
+where xyz is the password and dbst1_medium is the connection string, resolved inside the tnsnames.ora file.
+
 ### Read data from ADWH
 
 ```
