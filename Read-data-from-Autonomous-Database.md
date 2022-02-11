@@ -47,6 +47,12 @@ database_name = "dbtst1_medium"
 connection.update_repository(key=database_name, value=credential)
 ```
 
-### Example
+At this point, in any other Notebook you can use the info (and therefore the password stored inside the repository, using
+
+```
+repo = connection.get_repository(key=database_name)
+```
+
+### Example:
 
 https://github.com/luigisaetta/data-science-bp/blob/main/test_adwh_conn.ipynb
