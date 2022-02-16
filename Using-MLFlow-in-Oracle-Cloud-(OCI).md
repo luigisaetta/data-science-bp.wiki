@@ -75,3 +75,10 @@ You can find here a [full example Notebook](https://github.com/luigisaetta/data-
 
 and this is the kind of result that you get in MLFLow UI:
 ![mlflow screenshot](https://github.com/luigisaetta/data-science-bp/blob/main/mlflow1-jpg.jpg)
+
+### Some details on the setup
+
+This is the command used to start MLFlow on the Compute VM:
+```
+mlflow server --backend-store-uri   mysql+pymysql://mlflow:<pwd>@private-ip-of-db/mlflow_tracking_database --default-artifact-root file:/home/ubuntu/mlruns -h 0.0.0.0 -p 5000
+```
