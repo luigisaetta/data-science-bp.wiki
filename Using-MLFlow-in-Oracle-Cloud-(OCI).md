@@ -5,7 +5,7 @@ Username and passwords to allow access to MLFlow Web UI are stored in the file
 ```
 /etc/nginx/.htpasswd
 ```
-To create the file and add a first user the command is:
+To create the file and add a first user, the command is:
 
 ```
 sudo htpasswd -c /etc/nginx/.htpasswd <username>
