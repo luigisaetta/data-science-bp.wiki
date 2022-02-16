@@ -1,6 +1,6 @@
-Welcome to the data-science-bp wiki!
+Welcome to the **data-science-bp wiki**!
 
-Yes! This repository has a Wiki.
+Yes! This repository has a **Wiki**.
 In the Wiki I'll put a set of notes, to document with some more verbose details what is not so easy to describe using a NoteBook.
 
 To describe general concepts or techniques widely used.
