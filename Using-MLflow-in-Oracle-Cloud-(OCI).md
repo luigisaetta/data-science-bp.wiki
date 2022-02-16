@@ -51,7 +51,7 @@ To add any additional user the command to use is:
 ```
 sudo htpasswd /etc/nginx/.htpasswd <new user>
 ```
-This is the **list of measures taken to protect MLflow**:
+This is the **list of security measures taken to protect MLflow**:
 * MySQL DB is not accessible from the Internet; It has no public IP; MLflow accesses it using a private IP.
 * MLflow endpoint is not exposed to the Internet; The public subnet has security rules enabling public access only to NGINX port (80)
 * As an additional security measure, you can setup a Network Load Balancer and enable access only from it
