@@ -4,7 +4,9 @@
 To get the most out of your Machine Learning model, you need to do **Hyper-parameters optimization**
 
 It basically means that you have to try with different combinations of the hyper-parameters, to identify which combination is the fittest to your context. 
+
 Very often you would use a tool like Optuna, or an AutoML technology.
+
 But, especially in a long project, you will do a lot of tests, and to avoid losing some tracks, it is recommended to keep track, in a structured way, of all the trials and their results.
 
 [MLflow](https://mlflow.org/) is a tool that can be used for tracking. In this note I'll describe a possible setup in Oracle OCI, I'll give the details for the setup and how to integrate it with Notebooks.
