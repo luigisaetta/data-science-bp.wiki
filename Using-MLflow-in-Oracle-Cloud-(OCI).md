@@ -156,7 +156,7 @@ location / {
 ```
 The file myconfig.py used by Notebooks to store TRACKING_USERNAME, TRACKING_PASSWORD and TRACKING_URI has this format
 ```
-# config for auth on MLFlow
+# config for auth on MLflow
 config = {
    "TRACK_SERVER_URI" : "http://public-ip:80",
    "MLFLOW_TRACKING_USERNAME" : "test1",
