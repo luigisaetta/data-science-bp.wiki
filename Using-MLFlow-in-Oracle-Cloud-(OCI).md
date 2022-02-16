@@ -4,7 +4,7 @@
 ![architecture](https://github.com/luigisaetta/data-science-bp/blob/main/arch-mlflow-jpg.jpg)
 
 ### MySQL DB schema
-In my setup, I have created in the MySQL databasese an admin username called **mlflow** and a database 
+In my setup, I have created in the MySQL DB an admin username called **mlflow** and a database 
 ```
 mlflow_tracking_database
 ```
