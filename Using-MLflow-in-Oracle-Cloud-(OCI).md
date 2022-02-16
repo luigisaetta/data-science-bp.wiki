@@ -42,7 +42,7 @@ This is the list of tables:
 ```
 
 ### MLflow Security
-To protect and make **MLFlow** secure we use **NGINX**. NGINX acts as a reverse proxy and enables Basic Authentication.
+To protect and make **MLFlow** secure we use **NGINX**. NGINX is used as a **Reverse Proxy** and enables Basic Authentication.
 
 Username and passwords to allow access to MLFlow Web UI are **stored in the file** 
 ```
