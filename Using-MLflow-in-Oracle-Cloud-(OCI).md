@@ -76,6 +76,40 @@ You can find here a [full example Notebook](https://github.com/luigisaetta/data-
 and this is the kind of result that you get in MLflow UI:
 ![mlflow screenshot](https://github.com/luigisaetta/data-science-bp/blob/main/mlflow1-jpg.jpg)
 
+To interact with MLflow from inside the Notebook you need to do the following steps:
+```
+# import the Python library
+import mlflow
+
+# set some variables
+TRACK_SERVER_URI = config["TRACK_SERVER_URI"]
+
+# the key for succesfull auth is to set these two variables
+# see documentation in https://www.mlflow.org/docs/latest/tracking.html
+os.environ['MLFLOW_TRACKING_USERNAME'] = config["MLFLOW_TRACKING_USERNAME"]
+os.environ['MLFLOW_TRACKING_PASSWORD'] = config['MLFLOW_TRACKING_PASSWORD']
+
+# initialize and set experiment ID
+mlflow.set_tracking_uri(TRACK_SERVER_URI)
+
+EXP_NAME = "exp31"
+
+exp_id = mlflow.set_experiment(EXP_NAME)
+
+# start the experiment
+with mlflow.start_run():
+    # log the hyper-parameter you're tracking
+    mlflow.log_params(params)
+    
+    # log the metrics
+    mlflow.log_metric("acc", ACC)
+    
+    # end the run
+    mlflow.end_run()
+
+
+```
+
 ### Some details on the setup
 
 This is the command used to start MLflow on the Compute VM:
