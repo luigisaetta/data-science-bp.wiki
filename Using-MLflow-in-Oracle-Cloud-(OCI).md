@@ -83,7 +83,7 @@ This is the command used to start MLflow on the Compute VM:
 mlflow server --backend-store-uri   mysql+pymysql://mlflow:<pwd>@private-ip-of-db/mlflow_tracking_database --default-artifact-root file:/home/ubuntu/mlruns -h 0.0.0.0 -p 5000
 ```
 
-This could be the content of a script to start MLflow
+This could be the content of a script to start MLflow:
 ```
 source /home/ubuntu/anaconda3/etc/profile.d/conda.sh
 conda activate mlflow
@@ -96,7 +96,7 @@ The configuration filer for NGINX is:
 /etc/nginx/sites-enabled/default
 ```
 
-In this file you must put this location section
+In this file, you must put this location section:
 ```
 location / {
           proxy_pass http://localhost:5000;
