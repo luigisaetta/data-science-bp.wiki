@@ -91,7 +91,7 @@ mlflow server --backend-store-uri   mysql+pymysql://mlflow:mlflow-pwd@10.0.0.64/
 ```
 It is important to **open port 3306** on the subnet where the MYSQL DB service is exposed.
  
-The configuration filer for NGINX is:
+The configuration file for NGINX is:
 ```
 /etc/nginx/sites-enabled/default
 ```
