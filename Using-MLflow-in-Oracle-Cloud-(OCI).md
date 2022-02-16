@@ -1,4 +1,4 @@
-## Using MLFlow in OCI
+## Using MLflow in OCI
 
 ### Architecture
 ![architecture](https://github.com/luigisaetta/data-science-bp/blob/main/arch-mlflow-jpg.jpg)
@@ -34,7 +34,7 @@ This is the list of tables:
 +------------------------------------+
 ```
 
-### MLFlow Security
+### MLflow Security
 To protect and make **MLFlow** secure we use **NGINX**. NGINX acts as a reverse proxy and enables Basic Authentication.
 
 Username and passwords to allow access to MLFlow Web UI are **stored in the file** 
@@ -51,15 +51,15 @@ To add any additional user the command to use is:
 ```
 sudo htpasswd /etc/nginx/.htpasswd <new user>
 ```
-This is the **list of measures taken to protect MLFLow**:
+This is the **list of measures taken to protect MLflow**:
 * MySQL DB is not accessible from the Internet; It has no public IP; MLFLow accesses it using a private IP.
-* MLFlow endpoint is not exposed to the Internet; The public subnet has security rules enabling public access only to NGINX port (80)
+* MLflow endpoint is not exposed to the Internet; The public subnet has security rules enabling public access only to NGINX port (80)
 * As an additional security measure, you can setup a Network Load Balancer and enable access only from it
 * Passwords for users are stored in a file in a hashed format
-* As an additional measure, you can set up access to MLFlow UI using TLS; The termination endpoint can be set up on the Load Balancer
+* As an additional measure, you can set up access to MLflow UI using TLS; The termination endpoint can be set up on the Load Balancer
 
-### Access from a Notebook to MLFlow
-The access to MLFlow is mediated by NGINX and protected with Basic Authentication. Therefore, when we want to access MLFLow from the Notebook (to send parameters and metrics of the run) we need to specify a valid couple of: (username, password).
+### Access from a Notebook to MLflow
+The access to MLflow is mediated by NGINX and protected with Basic Authentication. Therefore, when we want to access MLflow from the Notebook (to send parameters and metrics of the run) we need to specify a valid couple of: (username, password).
 
 For that, we're using environment variables. Before calling MLFLow API we need to set two environment variables
 ```
@@ -68,17 +68,17 @@ os.environ['MLFLOW_TRACKING_PASSWORD'] = config['MLFLOW_TRACKING_PASSWORD']
 ```
 Note: In the example, since I don't want to show the password in the NB, the username and password are stored in a myconfig.py file and we're getting the values from that file.
 
-In the Notebook, MLFLow API calls will use the public endpoint, in the picture exposed by the Network Load Balancer.
+In the Notebook, MLflow API calls will use the public endpoint, in the picture exposed by the Network Load Balancer.
 
 ### A complete example
 You can find here a [full example Notebook](https://github.com/luigisaetta/data-science-bp/blob/main/mlflow_optuna.ipynb)
 
-and this is the kind of result that you get in MLFLow UI:
+and this is the kind of result that you get in MLflow UI:
 ![mlflow screenshot](https://github.com/luigisaetta/data-science-bp/blob/main/mlflow1-jpg.jpg)
 
 ### Some details on the setup
 
-This is the command used to start MLFlow on the Compute VM:
+This is the command used to start MLflow on the Compute VM:
 ```
 mlflow server --backend-store-uri   mysql+pymysql://mlflow:<pwd>@private-ip-of-db/mlflow_tracking_database --default-artifact-root file:/home/ubuntu/mlruns -h 0.0.0.0 -p 5000
 ```
