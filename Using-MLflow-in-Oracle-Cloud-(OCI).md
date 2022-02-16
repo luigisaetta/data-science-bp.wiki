@@ -8,6 +8,12 @@
 * A Linux Compute VM; In my setup, I have used as OS **Ubuntu 20.04**; 1-2 OCPU should be OK
 * MySQL Database Service (standalone); 1-2 OCPU should be OK
 
+MySQL DB Service must not be exposed in a public subnet, since it is only accessible from the MLflow VM.
+The MLflow VM is in the public subnet to make it accessible using SSH, for set-up and configuration.
+
+### Software building blocks
+This is the diagram of the software stack inside the Compute VM
+
 ### MySQL DB schema
 I have created, in the MySQL DB, an administrator whose username is **mlflow** and a database 
 ```
