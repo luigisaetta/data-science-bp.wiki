@@ -14,6 +14,7 @@ The MLflow VM is in the public subnet to make it accessible using SSH, for set-u
 ### Software building blocks
 This is the diagram of the software stack inside the Compute VM
 
+
 ### MySQL DB schema
 I have created, in the MySQL DB, an administrator whose username is **mlflow** and a database 
 ```
