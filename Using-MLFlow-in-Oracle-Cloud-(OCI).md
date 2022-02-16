@@ -32,7 +32,7 @@ This is the list of tables:
 ### MLFlow Security
 To protect and make **MLFlow** secure we use **NGINX**. NGINX acts as a reverse proxy and enables Basic Authentication.
 
-Username and passwords to allow access to MLFlow Web UI are stored in the file 
+Username and passwords to allow access to MLFlow Web UI are **stored in the file** 
 ```
 /etc/nginx/.htpasswd
 ```
@@ -46,6 +46,12 @@ To add any additional user the command to use is:
 ```
 sudo htpasswd /etc/nginx/.htpasswd <new user>
 ```
+This is the list of measures taken to protect MLFLow:
+* MySQL DB is not accessible from the Internet. It has no public IP. MLFLow access it using a private IP.
+* MLFlow endpoint is not exposed to the Internet; The public subnet has security rules enabling public access only to NGINX port (80)
+* As an additional security measure, you can setup a Network load balancer and enable access only from it
+* password for users are stored ina file in hashed format
+* as additional measure you can setup access to MLFlow UI using TLS; The termination endpoint can be setup on the Load Balancer
 
 ### Access from a Notebook to MLFlow
 The access to MLFlow is mediated by NGINX and protected with Basic Authentication. Therefore, when we want to access MLFLow from the Notebook (to send parameters and metrics) we need to specify a valid couple of: (username, password).
