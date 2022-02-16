@@ -5,7 +5,7 @@
 
 ### OCI Building blocks
 * A Network Load Balancer (optional)
-* A Linux Compute VM; In my setup I have used as OS **Ubuntu 20.04**; 1-2 OCPU should be OK
+* A Linux Compute VM; In my setup, I have used as OS **Ubuntu 20.04**; 1-2 OCPU should be OK
 * MySQL Database Service (standalone); 1-2 OCPU should be OK
 
 ### MySQL DB schema
@@ -51,8 +51,8 @@ To add any additional user the command to use is:
 ```
 sudo htpasswd /etc/nginx/.htpasswd <new user>
 ```
-This is the list of measures taken to protect MLFLow:
-* MySQL DB is not accessible from the Internet; It has no public IP; MLFLow access it using a private IP.
+This is the **list of measures taken to protect MLFLow**:
+* MySQL DB is not accessible from the Internet; It has no public IP; MLFLow accesses it using a private IP.
 * MLFlow endpoint is not exposed to the Internet; The public subnet has security rules enabling public access only to NGINX port (80)
 * As an additional security measure, you can setup a Network Load Balancer and enable access only from it
 * Passwords for users are stored in a file in a hashed format
@@ -70,7 +70,7 @@ Note: In the example, since I don't want to show the password in the NB, the use
 
 In the Notebook, MLFLow API calls will use the public endpoint, in the picture exposed by the Network Load Balancer.
 
-### A full example
+### A complete example
 You can find here a [full example Notebook](https://github.com/luigisaetta/data-science-bp/blob/main/mlflow_optuna.ipynb)
 
 and this is the kind of result that you get in MLFLow UI:
