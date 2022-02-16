@@ -1,3 +1,8 @@
+## Using MLFlow in OCI
+
+### Architecture
+![architecture](https://github.com/luigisaetta/data-science-bp/blob/main/arch-mlflow-jpg.jpg)
+
 ### MLFlow Security
 To protect and make **MLFlow** secure we use **NGINX**. NGINX acts as a reverse proxy and enables Basic Authentication.
 
