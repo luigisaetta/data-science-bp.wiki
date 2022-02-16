@@ -69,4 +69,4 @@ os.environ['MLFLOW_TRACKING_PASSWORD'] = config['MLFLOW_TRACKING_PASSWORD']
 Note: In the example, since I don't want to show the password in the NB, the username and password are stored in a myconfig.py file and we're getting the values from that file.
 
 ### Full example
-You can find here a [full example](https://github.com/luigisaetta/data-science-bp/blob/main/mlflow_optuna.ipynb)
+You can find here a [full example Notebook](https://github.com/luigisaetta/data-science-bp/blob/main/mlflow_optuna.ipynb)
