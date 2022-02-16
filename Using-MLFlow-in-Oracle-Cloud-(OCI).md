@@ -70,3 +70,6 @@ Note: In the example, since I don't want to show the password in the NB, the use
 
 ### Full example
 You can find here a [full example Notebook](https://github.com/luigisaetta/data-science-bp/blob/main/mlflow_optuna.ipynb)
+
+and this is the kind of result that you get in MLFLow UI:
+![mlflow screenshot](https://github.com/luigisaetta/data-science-bp/blob/main/mlflow1-jpg.jpg)
