@@ -136,7 +136,7 @@ location / {
           auth_basic_user_file /etc/nginx/.htpasswd;
         }
 ```
-The file myconfig.py used to store username and password has this format
+The file myconfig.py used by Notebooks to store TRACKING_USERNAME, TRACKING_PASSWORD and TRACKING_URI has this format
 ```
 # config for auth on MLFlow
 config = {
