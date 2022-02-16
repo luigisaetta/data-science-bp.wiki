@@ -3,7 +3,7 @@
 ### Architecture
 ![architecture](https://github.com/luigisaetta/data-science-bp/blob/main/arch-mlflow-jpg.jpg)
 
-### Buiding blocks
+### OCI Building blocks
 * A Network Load Balancer (optional)
 * A Linux Compute VM; In my setup I have used as OS **Ubuntu 20.04**; 1-2 OCPU should be OK
 * MySQL Database Service (standalone); 1-2 OCPU should be OK
