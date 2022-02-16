@@ -115,7 +115,7 @@ This is the command used to start MLflow on the Compute VM:
 mlflow server --backend-store-uri   mysql+pymysql://mlflow:<pwd>@private-ip-of-db/mlflow_tracking_database --default-artifact-root file:/home/ubuntu/mlruns -h 0.0.0.0 -p 5000
 ```
 
-This could be the content of a script to start MLflow:
+This could be the content of a shell script to start MLflow:
 ```
 source /home/ubuntu/anaconda3/etc/profile.d/conda.sh
 conda activate mlflow
