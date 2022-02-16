@@ -55,11 +55,11 @@ This is the list of measures taken to protect MLFLow:
 * MySQL DB is not accessible from the Internet; It has no public IP; MLFLow access it using a private IP.
 * MLFlow endpoint is not exposed to the Internet; The public subnet has security rules enabling public access only to NGINX port (80)
 * As an additional security measure, you can setup a Network Load Balancer and enable access only from it
-* Passwords for users are stored in a file in hashed format
+* Passwords for users are stored in a file in a hashed format
 * As an additional measure, you can set up access to MLFlow UI using TLS; The termination endpoint can be set up on the Load Balancer
 
 ### Access from a Notebook to MLFlow
-The access to MLFlow is mediated by NGINX and protected with Basic Authentication. Therefore, when we want to access MLFLow from the Notebook (to send parameters and metrics) we need to specify a valid couple of: (username, password).
+The access to MLFlow is mediated by NGINX and protected with Basic Authentication. Therefore, when we want to access MLFLow from the Notebook (to send parameters and metrics of the run) we need to specify a valid couple of: (username, password).
 
 For that, we're using environment variables. Before calling MLFLow API we need to set two environment variables
 ```
