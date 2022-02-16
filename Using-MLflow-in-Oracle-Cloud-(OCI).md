@@ -83,6 +83,8 @@ This is the command used to start MLflow on the Compute VM:
 mlflow server --backend-store-uri   mysql+pymysql://mlflow:<pwd>@private-ip-of-db/mlflow_tracking_database --default-artifact-root file:/home/ubuntu/mlruns -h 0.0.0.0 -p 5000
 ```
 
+It is important to **open port 3306** on the subnet where the MYSQL DB service is exposed.
+ 
 The file myconfig.py used to store username and password has this format
 ```
 # config for auth on MLFlow
