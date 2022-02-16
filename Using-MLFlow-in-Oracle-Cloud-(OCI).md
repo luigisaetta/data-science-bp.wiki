@@ -3,6 +3,32 @@
 ### Architecture
 ![architecture](https://github.com/luigisaetta/data-science-bp/blob/main/arch-mlflow-jpg.jpg)
 
+### MySQL DB schema
+In my setup, I have created in the MySQL databasese an admin username called **mlflow** and a database 
+```
+mlflow_tracking_database
+```
+
+This is the list of tables:
+```
++------------------------------------+
+| Tables_in_mlflow_tracking_database |
++------------------------------------+
+| alembic_version                    |
+| experiment_tags                    |
+| experiments                        |
+| latest_metrics                     |
+| metrics                            |
+| model_version_tags                 |
+| model_versions                     |
+| params                             |
+| registered_model_tags              |
+| registered_models                  |
+| runs                               |
+| tags                               |
++------------------------------------+
+```
+
 ### MLFlow Security
 To protect and make **MLFlow** secure we use **NGINX**. NGINX acts as a reverse proxy and enables Basic Authentication.
 
