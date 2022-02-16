@@ -139,7 +139,7 @@ source /home/ubuntu/anaconda3/etc/profile.d/conda.sh
 conda activate mlflow
 mlflow server --backend-store-uri   mysql+pymysql://mlflow:mlflow-pwd@10.0.0.64/mlflow_tracking_database --default-artifact-root file:/home/ubuntu/mlruns -h 0.0.0.0 -p 5000
 ```
-It is important to **open port 3306** on the subnet where the MYSQL DB service is exposed.
+It is important to **open port 3306** on the subnet where the MySQL DB service is exposed.
  
 The configuration file for NGINX is:
 ```
