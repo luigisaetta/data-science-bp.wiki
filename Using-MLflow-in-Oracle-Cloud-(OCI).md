@@ -91,6 +91,19 @@ mlflow server --backend-store-uri   mysql+pymysql://mlflow:mlflow-pwd@10.0.0.64/
 ```
 It is important to **open port 3306** on the subnet where the MYSQL DB service is exposed.
  
+The configuration filer for NGINX is:
+```
+/etc/nginx/sites-enabled/default
+```
+
+In this file you must put this location section
+```
+location / {
+          proxy_pass http://localhost:5000;
+          auth_basic "Restricted Content";
+          auth_basic_user_file /etc/nginx/.htpasswd;
+        }
+```
 The file myconfig.py used to store username and password has this format
 ```
 # config for auth on MLFlow
