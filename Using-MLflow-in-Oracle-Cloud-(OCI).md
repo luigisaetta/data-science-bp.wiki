@@ -9,7 +9,7 @@
 * A **MySQL Database Service** (standalone, 1-2 OCPU should be OK)
 
 MySQL DB Service must not be exposed in a public subnet, since it is only accessible from the MLflow VM.
-The MLflow VM is in the public subnet to make it accessible using SSH, for set-up and configuration.
+The MLflow VM is in the public subnet to make it accessible using SSH, for initial set-up and configuration.
 
 ### Software building blocks
 This is the diagram of the software stack inside the Compute VM
