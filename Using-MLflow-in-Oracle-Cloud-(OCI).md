@@ -4,9 +4,9 @@
 ![architecture](https://github.com/luigisaetta/data-science-bp/blob/main/arch-mlflow-jpg.jpg)
 
 ### OCI Building blocks
-* A Network Load Balancer (optional)
-* A Linux Compute VM; In my setup, I have used as OS **Ubuntu 20.04**; 1-2 OCPU should be OK
-* MySQL Database Service (standalone); 1-2 OCPU should be OK
+* A **Network Load Balancer** (optional)
+* A **Linux Compute VM** (In my setup, I have used as OS **Ubuntu 20.04**; 1-2 OCPU should be OK)
+* A **MySQL Database Service** (standalone, 1-2 OCPU should be OK)
 
 MySQL DB Service must not be exposed in a public subnet, since it is only accessible from the MLflow VM.
 The MLflow VM is in the public subnet to make it accessible using SSH, for set-up and configuration.
