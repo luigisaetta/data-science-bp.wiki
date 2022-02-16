@@ -16,3 +16,12 @@ To add any additional user the command to use is:
 sudo htpasswd /etc/nginx/.htpasswd <new user>
 ```
 
+### Access from a Notebook to MLFlow
+The access to MLFlow is mediated by NGINX and protected with Basic Authentication. Therefore, when we want to access MLFLow from the Notebook (to send parameters and metrics) we need to specify a valid couple of: (username, password).
+
+For that, we're using environment variables. Before calling MLFLow API we need to set two environment variables
+```
+os.environ['MLFLOW_TRACKING_USERNAME'] = config["MLFLOW_TRACKING_USERNAME"]
+os.environ['MLFLOW_TRACKING_PASSWORD'] = config['MLFLOW_TRACKING_PASSWORD']
+```
+Note: In the example, since I don't want to show the password in the NB, the username and password are stored in a myconfig.py file and we're getting the values from that file.
