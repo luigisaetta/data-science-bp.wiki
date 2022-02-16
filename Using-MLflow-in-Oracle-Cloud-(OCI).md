@@ -9,7 +9,7 @@
 * MySQL Database Service (standalone); 1-2 OCPU should be OK
 
 ### MySQL DB schema
-In my setup, I have created in the MySQL DB an admin username called **mlflow** and a database 
+I have created, in the MySQL DB, an administrator whose username is **mlflow** and a database 
 ```
 mlflow_tracking_database
 ```
