@@ -1,7 +1,7 @@
 ## Using MLflow in OCI
 
 ### Introduction
-To get the most out of your Machine Learning model, you need to do **Hyper-parameters optimization**
+To get the most out of your Machine Learning model, you need to do **Hyper-parameters optimization**.
 
 It basically means that you have to try with different combinations of the hyper-parameters, to identify which combination is the fittest to your context. 
 
