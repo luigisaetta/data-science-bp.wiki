@@ -24,7 +24,7 @@ The MLflow VM is in the public subnet to make it accessible using SSH, for initi
 
 ### Software building blocks
 This is the diagram of the software stack inside the Compute VM
-![software architecture](https://github.com/luigisaetta/data-science-bp/blob/main/soft-arch.jpg)
+![software architecture](https://github.com/luigisaetta/data-science-bp/blob/main/imgs/soft-arch.jpg)
 
 **MLflow** is serving the UI and the REST API used by MLflow Python API.
 **NGINX** acts as Reverse Proxy: all HTTP accessess come through it; It also adds the Basic Authentication to the flow.
@@ -96,7 +96,7 @@ In the Notebook, MLflow API calls will use the public endpoint, in the picture e
 You can find here a [full example Notebook](https://github.com/luigisaetta/data-science-bp/blob/main/mlflow_optuna.ipynb)
 
 and this is the kind of result that you get in MLflow UI:
-![mlflow screenshot](https://github.com/luigisaetta/data-science-bp/blob/main/mlflow1-jpg.jpg)
+![mlflow screenshot](https://github.com/luigisaetta/data-science-bp/blob/main/imgs/mlflow1-jpg.jpg)
 
 To interact with MLflow from inside the Notebook, you need to do the following steps:
 ```
