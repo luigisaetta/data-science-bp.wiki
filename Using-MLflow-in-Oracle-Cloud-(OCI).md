@@ -7,9 +7,9 @@ It basically means that you have to try with different combinations of the hyper
 
 Very often you would use a tool like Optuna, or an AutoML technology.
 
-But, especially in a long project, you will do a lot of tests, and to avoid losing some tracks, it is recommended to keep track, in a structured way, of all the trials and their results.
+But, especially in a long ML project, you will do a lot of experiments, and to avoid losing some tracks, it is recommended to keep track, in a structured way, of all the trials and their results.
 
-[MLflow](https://mlflow.org/) is a tool that can be used for tracking. In this note I'll describe a possible setup in Oracle OCI, I'll give the details for the setup and how to integrate it with Notebooks.
+[MLflow](https://mlflow.org/) is a tool that can be used for tracking these experiments. In this note I'll describe a possible setup in Oracle OCI, I'll give the details for the setup and how to integrate it with Notebooks.
 
 ### Architecture
 ![architecture](https://github.com/luigisaetta/data-science-bp/blob/main/arch-mlflow-jpg.jpg)
