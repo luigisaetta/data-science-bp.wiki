@@ -51,6 +51,7 @@ This is the list of tables:
 | tags                               |
 +------------------------------------+
 ```
+The schema is created by the MLflow tracking server the first time it connects to MySQL DB.
 
 ### MLflow Security
 To protect and make **MLFlow** secure we use **NGINX**. NGINX is used as a **Reverse Proxy** and enables Basic Authentication.
