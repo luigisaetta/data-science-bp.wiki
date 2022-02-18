@@ -59,7 +59,7 @@ The schema is created by the MLflow tracking server the first time it connects t
 ### MLflow Security
 To protect and make **MLFlow** secure we use **NGINX**. NGINX is used as a **Reverse Proxy** and enables **Basic Authentication**.
 
-Username and passwords to allow access to MLFlow Web UI are **stored in the file** 
+**Username and passwords** to allow access to MLFlow Web UI are stored in the file: 
 ```
 /etc/nginx/.htpasswd
 ```
