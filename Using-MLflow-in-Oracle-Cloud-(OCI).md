@@ -12,7 +12,7 @@ But, especially in a long ML project, you will do a lot of experiments, and to a
 [MLflow](https://mlflow.org/) is a tool that can be used for tracking these experiments. In this note I'll describe a possible setup in Oracle OCI, I'll give the details for the setup and how to integrate it with Notebooks.
 
 ### Architecture
-![architecture](https://github.com/luigisaetta/data-science-bp/blob/main/arch-mlflow-jpg.jpg)
+![architecture](https://github.com/luigisaetta/data-science-bp/blob/main/imgs/arch-mlflow-jpg.jpg)
 
 ### OCI Building blocks
 * A **Network Load Balancer** (optional)
