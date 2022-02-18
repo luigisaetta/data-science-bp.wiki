@@ -26,6 +26,9 @@ The MLflow VM is in the public subnet to make it accessible using SSH, for initi
 This is the diagram of the software stack inside the Compute VM
 ![software architecture](https://github.com/luigisaetta/data-science-bp/blob/main/soft-arch.jpg)
 
+**MLflow** is serving the UI and the REST API used by MLflow Python API.
+**NGINX** acts as Reverse Proxy: all HTTP accessess come through it; It also adds the Basic Authentication to the flow.
+
 ### MySQL DB schema
 I have created, in the MySQL DB, an administrator whose username is **mlflow** and a database 
 ```
