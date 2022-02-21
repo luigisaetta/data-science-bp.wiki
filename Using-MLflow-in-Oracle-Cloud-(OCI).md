@@ -16,7 +16,7 @@ But, especially in a long ML project, you will do a lot of experiments, and to a
 
 ### OCI Building blocks
 * A **Network Load Balancer** (optional)
-* A **Linux Compute VM** (In my setup, I have used as OS **Ubuntu 20.04**; 1-2 OCPU should be OK)
+* A **Linux Compute VM** (In my setup, OS **Ubuntu 20.04**; 1-2 OCPU should be OK)
 * A **MySQL Database Service** (standalone, 1-2 OCPU should be OK)
 
 MySQL DB Service must not be exposed in a public subnet, since it is only accessible from the MLflow VM.
