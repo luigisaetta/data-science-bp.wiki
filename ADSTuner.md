@@ -36,5 +36,7 @@ All these parameters are called Hyper-parameters. In one sentence: parameters ar
 
 Now, in many complex cases, the actual definition of the hyper-parameters values can give a nice boost to the performance of your model. In my experience, if you have done the best for all the other tasks (good data, ...) you can even get a 10% of an improvement. Maybe more (maybe less, it depends).
 
-So in every real-world project, if you want to get the most of the performances out of your model, you need to do "hyper-parameters optimization". In three characters: HPO.
+So in every real-world project, if you want to get the most of the performances out of your model, you need to do "hyper-parameters optimization". 
+
+In three characters: **HPO**.
 
