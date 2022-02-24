@@ -126,7 +126,17 @@ For example:
 
 Well, in many cases, your experience will guide you. I'll add some details at the end of the article.
 
+It is async!!!
 
+Yes, ADSTuner by default is executed asynchronously inside the Notebook. It means that while it runs you can execute other code.
+For example, with this code you can check the list of COMPLETED trial, order it with the best trials on top.
+
+```
+# this way we show only completed trials
+
+# you can execute this cell several times during the ADSTuner session ADSTuner by default is async
+tuner.trials[tuner.trials['state'] == 'COMPLETE'].sort_values(by=['value'], ascending=False)
+```
 
 
 
