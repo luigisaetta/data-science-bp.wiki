@@ -47,7 +47,23 @@ Ok, "no free lunch here". The optimal choice of hyper-parameters is not an easy 
 First of all, you need to know which one to set.
 
 Some of these are in some way common to different types of algorithms, like for example the learning rate. Some are very specific to the algorithm. So: 
-* First, **you need to know which one you should in general consider** (this is part of what we will call the strategy)
+* First, **you need to know which one you should, in general, consider** (this is part of what we will call the strategy)
 * Second, **you need to know which one you should consider inside your HPO strategy**. Some parameters are more important, some others could be important in your specific setting (for example, if overfitting is a real problem)
+* Third, you should define a reasonable range to explore, for each of the hyper-parameters inside your strategy
+* Then, you should in a systematic way explore the space of all possible combinations to find the one, or the range, where you get the best performances.
+
+Oh, I have forgotten one thing: before starting this journey, you must have carefully defined the metrics that are the best to define "the best model". In simple cases, it could be accuracy (for classification) and MAE (for regression). In some other cases, the choice is not obvious. The best thing would be to have a "single metric" as the reference for tuning.
+
+At this point, some people could think: no, it is **too complicated**. I need the help of experts here.
+Well, my opinion here is that ML and AI is a knowledge-intensive field. There is not a magic weapon, a silver bullet usable by everyone. 
+Only the teams with skilled Data Scientists in complex projects will be able to get the best results.
+But, nowadays, we have technology and tools that can help simplify HPO.
+
+This is part of the efforts in "AI Democratization".
+
+One of these tools is **ADSTuner** and I want to give an idea of how to use it and how it can simplify HPO for you.
+
+
+
 
 
