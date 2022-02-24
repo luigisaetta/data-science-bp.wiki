@@ -40,3 +40,14 @@ So in every real-world project, if you want to get the most of the performances 
 
 In three characters: **HPO**.
 
+## How to do HPO?
+
+Ok, "no free lunch here". The optimal choice of hyper-parameters is not an easy task. As I said, it requires experience. But also, a good method and tools.
+
+First of all, you need to know which one to set.
+
+Some of these are in some way common to different types of algorithms, like for example the learning rate. Some are very specific to the algorithm. So: 
+* First, **you need to know which one you should consider** (this is part of what we will call the strategy)
+* Second, you need to know which one you should consider inside your HPO strategy. Some parameters are more important, some others could be important in your specific setting (for example, if overfitting is a real problem)
+
+
