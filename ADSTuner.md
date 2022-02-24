@@ -74,13 +74,20 @@ There is a wide list of supported algorithms [here](https://docs.oracle.com/en-u
 
 Amongst the supported algorithms, you find **XGBoost, LightGBM**, together with the more basic ones.
 
-1. you can leave the decision on which parameters to tune to ADSTuner or define the list. In other words, if you want you can define the hyper-space explored in the search for the optimal setting, or leave the choice to ADSTuner.
-2. then you can define the metric used for the optimization, or again leave the choice to ADSTuner. For example, for a classification problem, the default choice is Accuracy, but you can set a different choice or even define a custom metric.
-3. you define criteria for terminating the HPO session: for example, you can specify a maximum "time budget" or a maximum number of trials.
-4. you launch the ADSTuner session inside a Notebook Session. And, the HPO is done asynchronously. In other words, you can leave it running and from time to time to see which are the best trials or even get a plot.
+2. you can leave the decision on which parameters to tune to ADSTuner or define the list. In other words, if you want you can define the hyper-space explored in the search for the optimal setting, or leave the choice to ADSTuner.
+3. then you can define the metric used for the optimization, or again leave the choice to ADSTuner. For example, for a classification problem, the default choice is Accuracy, but you can set a different choice or even define a custom metric.
+4. you define criteria for terminating the HPO session: for example, you can specify a maximum "time budget" or a maximum number of trials.
+5. you launch the ADSTuner session inside a Notebook Session. And, the HPO is done asynchronously. In other words, you can leave it running and from time to time to see which are the best trials or even get a plot.
 
 At the end you will get, inside a nice Pandas DataFrame:
 * the list of the trials, with the value chosen for the hyper-parameters and the value obtained for the metric
+* The index of the best trial, the one with the maximum (or minimum) value for the metric
+* The value for the best parameters
+* The best value for the metric
+
+You can actually launch an HPO session with ADSTuner with a few lines of code. 
+
+I have created a complete example here, where the chosen algorithm is XGBoost. For the example, the dataset chosen is the Wisconsin Breast Cancer Dataset.
 
 
 
