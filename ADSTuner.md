@@ -27,12 +27,12 @@ But every algorithm has parameters. At the end of the story, when we use the ter
 Some of the parameters "are learned" from the model during the training. Some parameters are not defined by the "Gradient Descent" (in case of Neural Networks" or by the optimization and must be in some way decided.
 
 Let us give some examples of these parameters not learned:
-* In case of a Fully Connected Neural Network: the number of layers, the number of neuronsfor each layer
-* The learning rate
-* In the case of Ensembles of Trees: the number of trees (number of individual predictors), the maximum depth of the trees
+* In case of a Fully Connected Neural Network: the **number of layers**, the **number of neurons** for each layer
+* The **learning rate**
+* In the case of Ensembles of Trees: the **number of trees** (number of individual predictors), the **maximum depth** of the trees
 * parameters controlling the measures to avoid overfitting
 
-All these parameters are called Hyper-parameters. In one sentence: parameters are learned during the training, hyper-parameters are not learned and must be set "from outside".
+All these parameters are called Hyper-parameters. In one sentence: _parameters are learned during the training, hyper-parameters are not learned and must be set "from outside_.
 
 Now, in many complex cases, the actual definition of the hyper-parameters values can give a nice boost to the performance of your model. In my experience, if you have done the best for all the other tasks (good data, ...) you can even get a 10% of an improvement. Maybe more (maybe less, it depends).
 
