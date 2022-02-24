@@ -93,6 +93,20 @@ I have created a complete example [here](https://github.com/luigisaetta/data-sci
 
 ## The most important step.
 
+First of all, we must define the class for the algorithm, the specific parameters we want to set (example: verbosity=0).
+Then, inside a dictionary, we must define:
+* the list of hyper-parameters that are explored during HPO
+* the range of values
+
+These two things define **the strategy** for HPO.
+
+```
+clf = XGBClassifier(random_state=0, verbosity=0)
+
+parms = {'max_depth': IntUniformDistribution(2, 10),
+         'reg_alpha': LogUniformDistribution(low=1e-1, high=10),
+         'n_estimators': IntUniformDistribution(50, 250, step=10)}
+```
 
 
 
