@@ -63,16 +63,27 @@ This is part of the efforts in "AI Democratization".
 
 One of these tools is **ADSTuner** and I want to give an idea of how to use it and how it can simplify HPO for you.
 
-ADSTuner: a short introduction.
+## ADSTuner: a short introduction.
 
 ADSTuner is a tool, developed by Oracle and based also on Open Source technology.
-One of the goals for its design has been to simplify HPO. To write less line of Python code to use it.
+One of the goals for its design has been to simplify HPO. To write fewer lines of Python code to use it.
 
-First: you have already chosen the algorithm you want to use. As I said, it is a tool for HPO. We have AutoML technology that could do the choice of the algorithm for you, but this is another subject.
+**First**: you have already chosen the algorithm you want to use. As I said, it is a tool for HPO. We have AutoML technology that could do the choice of the algorithm for you, but this is another subject.
 If you want to control the pipeline and decide which algorithm to use, the best choice is ADSTuner.
 There is a wide list of supported algorithms [here](https://docs.oracle.com/en-us/iaas/tools/ads-sdk/latest/user_guide/model_training/automl.html#notebook-example-hyperparameter-optimization-with-adstuner)
 
-Second: you can leave the decision on which parameters to tune to ADSTuner or 
+Amongst the supported algorithms, you find **XGBoost, LightGBM**, together with the more basic ones.
+
+**Second**: you can leave the decision on which parameters to tune to ADSTuner or define the list. In other words, if you want you can define the hyper-space explored in the search for the optimal setting, or leave the choice to ADSTuner.
+
+**Third**: then you can define the metric used for the optimization, or again leave the choice to ADSTuner. For example, for a classification problem, the default choice is Accuracy, but you can set a different choice or even define a custom metric.
+
+**Fourth**: you define criteria for terminating the HPO session: for example, you can specify a maximum "time budget" or a maximum number of trials.
+
+Fith: you launch the ADSTuner session inside a Notebook Session. And, the HPO is done asynchronously. In other words, you can leave it running and from time to time to see which are the best trials or even get a plot.
+
+
+
 
 
 
