@@ -118,6 +118,14 @@ At this point, we can launch the ADSTuner session. Here we define the criteria f
 tuner.tune(X_train, y_train, exit_criterion=[TimeBudget(1800)])
 ```
 
+As you can see, **it is almost easy. Four lines of code!**.
+Well, I do agree with you. Code is simple, but not so simple to define what to put inside the code.
+For example:
+* How to choose the ranges?
+* Why 5 folds and not 3 or seven?
+
+Well, in many cases, your experience will guide you. I'll add some details at the end of the article.
+
 
 
 
