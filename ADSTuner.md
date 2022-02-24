@@ -74,15 +74,13 @@ There is a wide list of supported algorithms [here](https://docs.oracle.com/en-u
 
 Amongst the supported algorithms, you find **XGBoost, LightGBM**, together with the more basic ones.
 
-**Second**: you can leave the decision on which parameters to tune to ADSTuner or define the list. In other words, if you want you can define the hyper-space explored in the search for the optimal setting, or leave the choice to ADSTuner.
+1. you can leave the decision on which parameters to tune to ADSTuner or define the list. In other words, if you want you can define the hyper-space explored in the search for the optimal setting, or leave the choice to ADSTuner.
+2. then you can define the metric used for the optimization, or again leave the choice to ADSTuner. For example, for a classification problem, the default choice is Accuracy, but you can set a different choice or even define a custom metric.
+3. you define criteria for terminating the HPO session: for example, you can specify a maximum "time budget" or a maximum number of trials.
+4. you launch the ADSTuner session inside a Notebook Session. And, the HPO is done asynchronously. In other words, you can leave it running and from time to time to see which are the best trials or even get a plot.
 
-**Third**: then you can define the metric used for the optimization, or again leave the choice to ADSTuner. For example, for a classification problem, the default choice is Accuracy, but you can set a different choice or even define a custom metric.
-
-**Fourth**: you define criteria for terminating the HPO session: for example, you can specify a maximum "time budget" or a maximum number of trials.
-
-Fith: you launch the ADSTuner session inside a Notebook Session. And, the HPO is done asynchronously. In other words, you can leave it running and from time to time to see which are the best trials or even get a plot.
-
-
+At the end you will get, inside a nice Pandas DataFrame:
+* the list of the trials, with the value chosen for the hyper-parameters and the value obtained for the metric
 
 
 
