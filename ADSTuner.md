@@ -108,6 +108,17 @@ parms = {'max_depth': IntUniformDistribution(2, 10),
          'n_estimators': IntUniformDistribution(50, 250, step=10)}
 ```
 
+Then, we can create an ADSTuner object. We can specify that we want to do K-fold cross-validation (CV) and the number of folds. Them, we pass the object defining the strategy.
+```
+tuner = ADSTuner(clf, cv=5, strategy=parms)
+```
+
+At this point, we can launch the ADSTuner session. Here we define the criteria for exit (in this case, a maximum time budget of 1800 seconds).
+```
+tuner.tune(X_train, y_train, exit_criterion=[TimeBudget(1800)])
+```
+
+
 
 
 
