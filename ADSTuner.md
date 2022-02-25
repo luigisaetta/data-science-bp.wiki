@@ -110,7 +110,7 @@ parms = {'max_depth': IntUniformDistribution(2, 10),
          'n_estimators': IntUniformDistribution(50, 250, step=10)}
 ```
 
-Then, we can create an ADSTuner object. We can specify that we want to do K-fold cross-validation (CV) and the number of folds. Them, we pass the object defining the strategy.
+Then, we can create an ADSTuner object. We can specify that we want to do K-fold cross-validation (CV) and the number of folds. Then, we pass the object defining the strategy.
 ```
 tuner = ADSTuner(clf, cv=5, strategy=parms)
 ```
