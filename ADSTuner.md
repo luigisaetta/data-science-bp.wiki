@@ -128,18 +128,25 @@ At this point, we can launch the ADSTuner session. Here we define the criteria f
 tuner.tune(X_train, y_train, exit_criterion=[TimeBudget(1800)])
 ```
 
+As exit criteria, we can also define a maximum number of trials
+```
+exit_criterion=[NTrials(5)]
+```
+
 As you can see, **it is almost easy. Four lines of code!**.
-Well, I do agree with you. Code is simple, but not so simple to define what to put inside the code.
+But wait a minute, I do agree with you. Code is simple, but it is not so simple to define what to put inside the code.
+
 For example:
-* How to choose the ranges?
+* How to choose the ranges in the strategy?
 * Why 5 folds and not 3 or seven?
+* How can we be sure to have tuned all the needed hyper-parameters?
 
 Well, in many cases, your experience will guide you. I'll add some details at the end of the article.
 
-It is async!!!
+One more thing: **ADSTuner is async!!!**
 
-Yes, ADSTuner by default is executed asynchronously inside the Notebook. It means that while it runs you can execute other code.
-For example, with this code you can check the list of COMPLETED trial, order it with the best trials on top.
+ADSTuner by default is executed asynchronously inside the Notebook. It means that while it runs you can execute other code.
+For example, with this code you can check the list of COMPLETED trials, and order it with the best trials on top.
 
 ```
 # this way we show only completed trials
