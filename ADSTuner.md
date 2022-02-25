@@ -91,7 +91,9 @@ You can actually launch an HPO session with ADSTuner with a few lines of code.
 
 ## ADSTuner: an example.
 
-I have created a complete example [here](https://github.com/luigisaetta/data-science-bp/blob/main/ads_tuner_mlflow_xgb1.ipynb), where the chosen algorithm is XGBoost. For the example, the dataset chosen is the Wisconsin Breast Cancer Dataset.
+I have created a complete example [here](https://github.com/luigisaetta/data-science-bp/blob/main/ads_tuner_mlflow_xgb1.ipynb), where the chosen algorithm is XGBoost. 
+
+For this example, the chosen dataset is the Wisconsin Breast Cancer Dataset.
 
 ## The most important step.
 
