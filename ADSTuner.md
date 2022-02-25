@@ -103,6 +103,11 @@ Then, inside a dictionary, we must define:
 These two things define **the strategy** for HPO.
 
 ```
+# imports
+from ads.hpo.stopping_criterion import *
+from ads.hpo.distributions import *
+from ads.hpo.search_cv import ADSTuner, NotResumableError
+
 clf = XGBClassifier(random_state=0, verbosity=0)
 
 # here we define the list of hyper-parameters we want to tune and the ranges
