@@ -130,9 +130,9 @@ At this point, we can launch the ADSTuner session. Here we define the criteria f
 tuner.tune(X_train, y_train, exit_criterion=[TimeBudget(1800)])
 ```
 
-As exit criteria, we can also define a maximum number of trials
+As exit criteria, we can also define a maximum number of trials:
 ```
-exit_criterion=[NTrials(5)]
+exit_criterion=[NTrials(5)
 ```
 
 As you can see, **it is almost easy. Four lines of code!**.
