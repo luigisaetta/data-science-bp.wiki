@@ -95,22 +95,25 @@ I have created a complete example [here](https://github.com/luigisaetta/data-sci
 
 ## The most important step.
 
-First of all, we must define the class for the algorithm, the specific parameters we want to set (example: verbosity=0).
+First of all, we must define the Python class for the algorithm, together with the specific parameters we want to set (example: verbosity=0).
 Then, inside a dictionary, we must define:
-* the list of hyper-parameters that are explored during HPO
-* the range of values
+* the list of hyper-parameters that are explored (tuned) during HPO
+* the range of values, constraining the exploration
 
 These two things define **the strategy** for HPO.
 
 ```
 clf = XGBClassifier(random_state=0, verbosity=0)
 
+# here we define the list of hyper-parameters we want to tune and the ranges
 parms = {'max_depth': IntUniformDistribution(2, 10),
          'reg_alpha': LogUniformDistribution(low=1e-1, high=10),
          'n_estimators': IntUniformDistribution(50, 250, step=10)}
 ```
 
-Then, we can create an ADSTuner object. We can specify that we want to do K-fold cross-validation (CV) and the number of folds. Then, we pass the object defining the strategy.
+Then, we can create an **ADSTuner object**. 
+
+In addition, we can specify that we want to do **K-fold cross-validation (CV)** and the number of folds. Then, we pass the object defining the strategy.
 ```
 tuner = ADSTuner(clf, cv=5, strategy=parms)
 ```
