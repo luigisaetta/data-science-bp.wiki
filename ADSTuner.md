@@ -157,6 +157,38 @@ For example, with this code you can check the list of COMPLETED trials, and orde
 tuner.trials[tuner.trials['state'] == 'COMPLETE'].sort_values(by=['value'], ascending=False)
 ```
 
+## Tracking best results in MLFLow.
+
+An interesting feature that can be used together with ADSTuner is to track the ADSTuner sessions in MLFlow.
+
+With these lines of code you can register in MLFlow the best results obtained in the ADSTuner session:
+
+```
+# get the data from the best trial and track them in MLFLow
+# using a myconfig.py file I avoid to show passwords in the NB
+from myconfig import config
+import os
+
+TRACK_SERVER_URI = config["TRACK_SERVER_URI"]
+
+# the key for succesfull auth is to set these two variables
+# see documentation in https://www.mlflow.org/docs/latest/tracking.html
+os.environ['MLFLOW_TRACKING_USERNAME'] = config["MLFLOW_TRACKING_USERNAME"]
+os.environ['MLFLOW_TRACKING_PASSWORD'] = config['MLFLOW_TRACKING_PASSWORD']
+
+mlflow.set_tracking_uri(TRACK_SERVER_URI)
+
+EXP_NAME = "exp-xgb-adstuner2"
+
+exp_id = mlflow.set_experiment(EXP_NAME)
+
+with mlflow.start_run():
+    mlflow.log_params(tuner.best_params)
+    
+    mlflow.log_metric("acc", round(tuner.best_score, 4))
+    
+    mlflow.end_run()
+```
 
 
 
