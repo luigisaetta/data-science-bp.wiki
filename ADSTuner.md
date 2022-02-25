@@ -21,6 +21,7 @@ Well, unfortunately, there is no "one best". Here we must be guided by the exper
 If we constrain our discussion to problems based on "tabular data", with enough confidence we can say that we have two choices:
 * Gradient Boosting Models (GBM)
 * Specialized Neural Networks (like TabNet)
+
 This is at least the experience that you get if you give from time to time, as me, a close look to Kaggle.
 
 But every algorithm has parameters. At the end of the story, when we use the term "training" it actually means that using mathematical techniques, we're trying to define the best parameters for our model.
