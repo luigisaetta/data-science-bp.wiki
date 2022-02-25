@@ -8,7 +8,7 @@ If you want to get the most out of your Machine Learning (ML)  Model you can do 
 * try with different algorithms
 * ....
 
-but there is always an activity that can seem difficult, at least for non-expert: tuning of the hyper-parameters of the model.
+but there is always an activity that can seem difficult, at least for non-expert: tuning the hyper-parameters of the model.
 
 **ADSTuner** is a tool provided by Oracle as part of our Accelerated Data Science Library (ADS) that can greatly simplify this task.
 And what is really interesting, ADS now is **Open Source**
