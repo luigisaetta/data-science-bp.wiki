@@ -190,5 +190,6 @@ with mlflow.start_run():
     mlflow.end_run()
 ```
 
+If you want some more details on a possible solution to set-up MLflow in Oracle OCI, you can find a detailed more [here](https://github.com/luigisaetta/data-science-bp/wiki/Using-MLflow-in-Oracle-Cloud-(OCI)).
 
 
