@@ -15,7 +15,7 @@ And what is really interesting, ADS now is **Open Source** and can be installed 
 
 ## Hyper-parameters.
 
-In ML there is a wide set of available algorithms and implementation. And one of the first difficult decisions is: which one to choose that is the best for our project.
+In ML there is a wide set of available algorithms and implementations. And one of the first difficult decisions is: which one to choose that is the best for our project.
 Well, unfortunately, there is no "one best". Here we must be guided by the experience.
 If we constrain our discussion to problems based on "tabular data", with enough confidence we can say that we have two choices:
 * Gradient Boosting Models (GBM)
