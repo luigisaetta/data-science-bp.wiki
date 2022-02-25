@@ -95,7 +95,7 @@ I have created a complete example [here](https://github.com/luigisaetta/data-sci
 
 For this example, the chosen dataset is the Wisconsin Breast Cancer Dataset.
 
-## The most important step.
+## The most important steps.
 
 First of all, we must define the Python class for the algorithm, together with the specific parameters we want to set (example: verbosity=0).
 Then, inside a dictionary, we must define:
