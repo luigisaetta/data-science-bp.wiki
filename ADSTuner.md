@@ -26,17 +26,17 @@ This is at least the experience that you get if you give from time to time, as m
 
 But every algorithm has parameters. At the end of the story, when we use the term "training" it actually means that using mathematical techniques, we're trying to define the best parameters for our model.
 
-Some of the parameters "are learned" from the model during the training. Some parameters are not defined by the "Gradient Descent" (in case of Neural Networks" or by the optimization and must be in some way decided.
+Some of the parameters "are learned" from the model during the training. Some parameters are not defined by the "Gradient Descent" (in the case of Neural Networks") or by the optimization loop and must be in some way decided.
 
 Let us give some examples of these parameters not learned:
 * In case of a Fully Connected Neural Network: the **number of layers**, the **number of neurons** for each layer
 * The **learning rate**
 * In the case of Ensembles of Trees: the **number of trees** (number of individual predictors), the **maximum depth** of the trees
-* parameters controlling the measures to avoid overfitting
+* Parameters controlling the measures to avoid overfitting
 
 All these parameters are called Hyper-parameters. In one sentence: _parameters are learned during the training, hyper-parameters are not learned and must be set "from outside_.
 
-Now, in many complex cases, the actual definition of the hyper-parameters values can give a nice boost to the performance of your model. In my experience, if you have done the best for all the other tasks (good data, ...) you can even get a 10% of an improvement. Maybe more (maybe less, it depends).
+Now, in many complex cases, a careful definition of the hyper-parameters values can give a nice boost to the performance of your model. In my experience, if you have done the best for all the other tasks (good data, ...) you can even get a 10% of improvement,  maybe more (maybe less, it depends).
 
 So in every real-world project, if you want to get the most of the performances out of your model, you need to do "hyper-parameters optimization". 
 
@@ -48,17 +48,17 @@ Ok, "no free lunch here". The optimal choice of hyper-parameters is not an easy 
 
 First of all, you need to know which one to set.
 
-Some of these are in some way common to different types of algorithms, like for example the learning rate. Some are very specific to the algorithm. So: 
+Some of these are in some way common to different types of algorithms, like for example the **learning rate**. Some are very specific to the algorithm. So: 
 1. **you need to know which one you should, in general, consider** (this is part of what we will call the strategy)
 2. **you need to know which one you should consider inside your HPO strategy**. Some parameters are more important, some others could be important in your specific setting (for example, if overfitting is a real problem)
 3. you should define a reasonable range to explore, for each of the hyper-parameters inside your strategy
 4. Then, you should in a systematic way explore the space of all possible combinations to find the one, or the range, where you get the best performances.
 
-Oh, I have forgotten one thing: before starting this journey, you must have carefully defined the metrics that are the best to define "the best model". In simple cases, it could be accuracy (for classification) and MAE (for regression). In some other cases, the choice is not obvious. The best thing would be to have a "single metric" as the reference for tuning.
+Oh, I have forgotten one thing: before starting this journey, you must have carefully defined the metrics to define "the best model". In simple cases, it could be accuracy (for classification) and MAE (for regression). In some other cases, the choice is not obvious. The best thing would be to have a "single metric" as the reference for tuning.
 
 At this point, some people could think: no, it is **too complicated**. I need the help of experts here.
 Well, my opinion here is that ML and AI is a knowledge-intensive field. There is not a magic weapon, a silver bullet usable by everyone. 
-Only the teams with skilled Data Scientists in complex projects will be able to get the best results.
+Only the teams with skilled Data Scientists will be able to get the best results in complex projects.
 But, nowadays, we have technology and tools that can help simplify HPO.
 
 This is part of the efforts in "AI Democratization".
@@ -67,7 +67,7 @@ One of these tools is **ADSTuner** and I want to give an idea of how to use it a
 
 ## ADSTuner: a short introduction.
 
-ADSTuner is a tool, developed by Oracle and based also on Open Source technology.
+ADSTuner is a tool, developed by Oracle and based also on Open Source technology (Optuna).
 One of the goals for its design has been to simplify HPO. To write fewer lines of Python code to use it.
 
 **First**: you have already chosen the algorithm you want to use. As I said, it is a tool for HPO. We have AutoML technology that could do the choice of the algorithm for you, but this is another subject.
