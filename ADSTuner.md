@@ -157,11 +157,11 @@ For example, with this code you can check the list of COMPLETED trials, and orde
 tuner.trials[tuner.trials['state'] == 'COMPLETE'].sort_values(by=['value'], ascending=False)
 ```
 
-## Tracking best results in MLFLow.
+## Tracking best results in MLflow.
 
-An interesting feature that can be used together with ADSTuner is to track the ADSTuner sessions in MLFlow.
+An interesting feature that can be used is to track the ADSTuner sessions in MLFlow.
 
-With these lines of code you can register in MLFlow the best results obtained in the ADSTuner session:
+With these lines of code you can register, in MLFlow, the best results obtained in the ADSTuner session:
 
 ```
 # get the data from the best trial and track them in MLFLow
