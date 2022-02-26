@@ -70,7 +70,7 @@ One of these tools is **ADSTuner** and I want to give an idea of how to use it a
 ADSTuner is a tool, developed by Oracle and based also on Open Source technology (Optuna).
 One of the goals for its design has been to simplify HPO. To write fewer lines of Python code to use it.
 
-**First**: you have already chosen the algorithm you want to use. As I said, it is a tool for HPO. We have AutoML technology that could do the choice of the algorithm for you, but this is another subject.
+1. you have already chosen the algorithm you want to use. As I said, it is a tool for HPO. We have AutoML technology that could do the choice of the algorithm for you, but this is another subject.
 If you want to control the pipeline and decide which algorithm to use, the best choice is ADSTuner.
 There is a wide list of supported algorithms [here](https://docs.oracle.com/en-us/iaas/tools/ads-sdk/latest/user_guide/model_training/automl.html#notebook-example-hyperparameter-optimization-with-adstuner)
 
