@@ -30,11 +30,13 @@ conda install -c conda-forge lightgbm
 conda install -c conda-forge matplotlib
 conda install -c anaconda seaborn
 conda install -c conda-forge plotly
-conda install notebook
+# required for ADSTuner
 conda install -c conda-forge optuna
+
+conda install notebook
 ```
 
-At this point you can install Oracle ADS
+At this point you can install **Oracle ADS**
 
 ```
 pip install oracle-ads[notebook,boosted]
