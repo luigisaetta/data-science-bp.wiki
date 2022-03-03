@@ -15,7 +15,7 @@ conda create -n ads-local3 python=3.8
 conda activate ads-local3
 ```
 
-Installed all the required libraries:
+Install all the required libraries:
 
 ```
 conda install -c anaconda scikit-learn
@@ -23,6 +23,7 @@ conda install -c anaconda scikit-learn
 conda install pandas
 conda install -c conda-forge catboost
 conda install -c conda-forge xgboost
+conda install -c conda-forge lightgbm
 conda install -c conda-forge matplotlib
 conda install -c anaconda seaborn
 conda install -c conda-forge plotly
