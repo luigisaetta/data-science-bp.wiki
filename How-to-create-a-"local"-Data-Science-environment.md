@@ -10,9 +10,10 @@ Install Anaconda
 
 Create a conda environment:
 
+```
 conda create -n ads-local3 python=3.8
-
-
+conda activate ads-local3
+```
 
 
 
