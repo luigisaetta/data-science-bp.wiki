@@ -19,7 +19,6 @@ Install all the required libraries:
 
 ```
 conda install -c anaconda scikit-learn
- 
 conda install pandas
 conda install -c conda-forge catboost
 conda install -c conda-forge xgboost
@@ -31,5 +30,10 @@ conda install notebook
 conda install -c conda-forge optuna
 ```
 
+At this point you can install Oracle ADS
+
+```
+pip install oracle-ads[notebook,boosted]
+```
 
 
