@@ -1,6 +1,6 @@
 ## Introduction.
 
-In this note I give some details on how to create a local environment that is in some way compatible with Oracle Data Science in Cloud.
+In this note I give some details on how to create a local environment that is in some way compatible with **Oracle Data Science** in Cloud.
 
 ## Requirements.
 
