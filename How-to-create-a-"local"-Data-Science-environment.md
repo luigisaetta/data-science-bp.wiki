@@ -1,3 +1,7 @@
+## Introduction.
+
+In this note I give some details on how to create a local environment that is in some way compatible with Oracle Data Science in Cloud.
+
 ## Requirements.
 
 I have tested it on a **Linux Ubuntu (20.04 LTS)** machine at my Home.
