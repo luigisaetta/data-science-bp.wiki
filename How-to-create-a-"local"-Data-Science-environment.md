@@ -9,7 +9,7 @@ But it should work (with minor changes) also on a Mac or using Oracle (or RH) Li
 Install Anaconda
 * for example, you can follow the steps detailed [here](https://www.digitalocean.com/community/tutorials/how-to-install-the-anaconda-python-distribution-on-ubuntu-20-04)
 
-Create a conda environment:
+Create a conda environment and activate it:
 
 ```
 conda create -n ads-local3 python=3.8
@@ -21,9 +21,12 @@ Install all the required libraries:
 ```
 conda install -c anaconda scikit-learn
 conda install pandas
+
+# this is a choice for GBM, you can add others
 conda install -c conda-forge catboost
 conda install -c conda-forge xgboost
 conda install -c conda-forge lightgbm
+
 conda install -c conda-forge matplotlib
 conda install -c anaconda seaborn
 conda install -c conda-forge plotly
