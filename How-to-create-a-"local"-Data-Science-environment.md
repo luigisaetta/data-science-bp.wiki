@@ -7,7 +7,7 @@ But it should work (with minor changes) also on a Mac or using Oracle (or RH) LI
 ## Installation steps.
 
 Install Anaconda
-* for example, you can follow the steps detailed here: https://www.digitalocean.com/community/tutorials/how-to-install-the-anaconda-python-distribution-on-ubuntu-20-04
+* for example, you can follow the steps detailed [here](https://www.digitalocean.com/community/tutorials/how-to-install-the-anaconda-python-distribution-on-ubuntu-20-04)
 
 Create a conda environment:
 
