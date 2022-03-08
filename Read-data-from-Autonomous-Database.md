@@ -78,4 +78,5 @@ https://github.com/luigisaetta/data-science-bp/blob/main/test_adwh_conn.ipynb
 ### Other options
 
 Here, we have used ADS DatasetFactory to connect to ADWH. DatasetFactory used cx_Oracle behind the scene.
+
 Another option is to use SQLAlchemy+cx_Oracle. This second option is explored in another Notebook.
