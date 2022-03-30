@@ -22,10 +22,11 @@ After having serialized the model, it is saved as a pickle file and we then foll
 These are the steps we need to take care of:
 1. Save the trained model in a suitable serialization format
 2. Create a directory for all the files that will be bundled together in the Model Catalog, together with the serialized model
-3. Specify some metadata
-4. Customize the code in the file score.py
-5. Save all the bundle to the Model Catalog
-6. Deploy the Model as a REST service
+3. "Prepare" all the files that will be bundled together
+4. Specify some metadata
+5. Customize the code in the file score.py
+6. Save all the bundle to the Model Catalog
+7. Deploy the Model as a REST service
 
 In the next notes we will follow the NB example for which we have provided a link.
 
@@ -63,7 +64,29 @@ if not os.path.exists(PATH_ARTEFACT):
 
 The directory (called model-files) is created inside the directory containing or Notebook
 
+### 3. "Prepare" the bundle
 
+```
+artifact = prepare_generic_model(model=model, model_path=PATH_ARTEFACT,
+                                 force_overwrite=True, 
+                                 data_science_env=True,
+                                 X_sample=X_test,
+                                 y_sample=y_test,
+                                 use_case_type=UseCaseType.REGRESSION)
 
+# add the model file to the PATH_ARTEFACT directory
+pickle.dump(model, open(PATH_ARTEFACT + "/" + MODEL_FILE_NAME, "wb"))
 
+# to set the serialization format in metadata
+artifact.reload(model_file_name=MODEL_FILE_NAME)
+```
 
+For this step we're using some functions from Oracle ADS.
+
+In the example, we have used one of the conda environment provided by OCI Data Science. Therefore, we have specified
+
+```
+data_science_env=True
+```
+
+Then, ADS has identified the environment from the Notebook. If we have created a custom conda environment, we need to publish it to the Object Storage and specify his pat.
