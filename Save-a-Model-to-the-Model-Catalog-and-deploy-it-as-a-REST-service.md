@@ -27,6 +27,26 @@ These are the steps we need to take care of:
 5. Save all the bundle to the Model Catalog
 6. Deploy the Model as a REST service
 
+In the next notes we will follow the NB example for which we have provided a link.
+
+###  Save the trained model
+
+The model has been trained with the code
+
+```
+model = xgb.XGBRegressor(**tuner.best_params)
+
+model.fit(X_train, y_train)
+```
+
+We can then save it as a pickle file using:
+
+```
+MODEL_FILE_NAME = "model.pkl"
+
+pickle.dump(model, open(MODEL_FILE_NAME, "wb"))
+```
+
 
 
 
