@@ -10,3 +10,23 @@ In this Wiki page we will explore two nice features of **OCI Data Science**:
 
 A complete example is in the NoteBook [here](https://github.com/luigisaetta/data-science-bp/blob/main/california_housing_model_deployment.ipynb)
 
+In the Notebook we train a model on the California Housing Dataset, taken from sklearn.
+After having serialized the model, it is saved as a pickle file and we then follow all the steps needed to 
+* prepare some files that will be bundled, in the Model catalog, together the model
+* add some metadata (the "slug" that identifies the conda environment used to develop the model
+* add the input and output schema
+* add some custom steps (logging, some check on the input values), to show how the REST service can be customized
+
+### High-level view of the steps
+
+These are the steps we need to take care of:
+1. Save the trained model in a suitable serialization format
+2. Create a directory for all the files that will be bundled together in the Model catalog, together with the serialized model
+3. Specify some metadata
+4. Customize the code in the file score.py
+5. Save all the bundle to the Model Catalog
+6. Deploy the Model as a REST service
+
+
+
+
