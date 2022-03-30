@@ -124,13 +124,14 @@ Normally, you want to add:
 * logging, in order to be able if some wrong values are provide as input, when the model is in production as a REST service
 * pre-processing of the input data; For example, scaling, or coding in case of categorical features
 
-Remember, that before calling the **predict** function, you must execute on the input the same transformation done on the training set, exactly with the same steps.
-In the example, it is assumed that these trasformations will be done on the data from the client, before sending the data to the REST service, and therefore are not needed.
+Remember, that before calling the **predict** function, you must execute on the input the same transformations done on the training set, exactly with the same steps.
+In the example, it is assumed that these transformations will be done on the data from the client, before sending the data to the REST service, and therefore are not needed.
 
-Guidelines:
-* write the needed code in the load_model, to load the model from the serialized format. The code needed depends on the serialization format
+**Guidelines**:
+* write the needed code in the load_model function, to load the model from the serialized format. The code needed depends on the serialization format
 * transform the input from the JSON sent on the wire to a numpy array; See the example
 * eventually apply pre-processing in the provided function
 * all all the logging; Eventually you can disable some logging after all the tests
 * test the code in the Notebook before saving to the Model Catalog; Again, see the example
+
 
