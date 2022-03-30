@@ -110,3 +110,22 @@ prepare_generic_model
 ```
  we can add some metadata. For example, we have specified that the use-case is a Regression one. It is also possible to create and specify some custom metadata.
 
+### Customize the code in **score.py**
+
+We normally need to add some customizations to the behaviour of the REST service. Therefore, we need to add some code.
+TO do that, we need to modify the file score.py that is generated in the "model-files" directory. The best thing is to do again in a Notebook cell. A good starting point could be the code we have provided in the example.
+
+Normally, you want to add:
+* logging, in order to be able if some wrong values are provide as input, when the model is in production as a REST service
+* pre-processing of the input data; For example, scaling, or coding in case of categorical features
+
+Remember, that before calling the predict functio, you must execute on the input the same transformation done on the training set, exactly with the same steps.
+In the example, it is assumed that these trasformations will be done on the data from the client, before sending the data to the REST service, and therefore are not needed.
+
+Guidelines:
+* write the needed code in the load_model, to load the model from the serialized format. The code needed depends on the serialization format
+* transform the input from the JSON sent on the wire to a numpy array; See the example
+* eventually apply pre-processing in the provided function
+* all all the logging; Eventually you can disable some logging after all the tests
+* test the code in the Notebook before saving to the Model Catalog; Again, see the example
+
