@@ -106,7 +106,7 @@ we will publish the model serialization format as a metadata.
 In the call to the 
 
 ```
-prepare_generic_model
+prepare_generic_model()
 ```
 we can add some metadata. For example, we have specified that the use-case is a Regression one, with the parameter
 
