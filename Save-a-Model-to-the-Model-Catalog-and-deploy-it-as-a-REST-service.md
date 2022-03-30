@@ -39,7 +39,7 @@ model = xgb.XGBRegressor(**tuner.best_params)
 model.fit(X_train, y_train)
 ```
 
-We can then save it, as a pickle, file using:
+We can then save it, as a **pickle** file using:
 
 ```
 MODEL_FILE_NAME = "model.pkl"
