@@ -115,7 +115,7 @@ use_case_type=UseCaseType.REGRESSION
 ```
 It is also possible to create and specify some custom metadata.
 
-### Customize the code in **score.py**
+### 5. Customize the code in **score.py**
 
 We normally need to add some customizations to the behaviour of the REST service. Therefore, we need to add some code.
 To do that, we need to modify the file **score.py** that is generated in the "model-files" directory. The best thing is to do again in a Notebook cell. A good starting point could be the code we have provided in the example.
@@ -134,4 +134,27 @@ In the example, it is assumed that these transformations will be done on the dat
 * all all the logging; Eventually you can disable some logging after all the tests
 * test the code in the Notebook before saving to the Model Catalog; Again, see the example
 
+### 6. Save all the bundle to the Model Catalog
 
+```
+compartment_id = os.environ['NB_SESSION_COMPARTMENT_OCID']
+project_id = os.environ['PROJECT_OCID']
+
+set_auth(auth='resource_principal')
+
+#
+# Save to Model Catalog
+#
+catalog_entry = artifact.save(display_name='california-housing1', 
+                              description='A model for regression',
+                              # to avoid to commit (be careful)
+                              ignore_pending_changes=True)
+```
+
+If you want to be sure that all the code has been already synchronized with the git repository, then set
+
+```
+ignore_pending_changes=False
+```
+
+If there are pending changes, you'll be warned.
