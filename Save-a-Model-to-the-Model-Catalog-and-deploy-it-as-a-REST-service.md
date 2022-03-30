@@ -21,7 +21,7 @@ After having serialized the model, it is saved as a pickle file and we then foll
 
 These are the steps we need to take care of:
 1. Save the trained model in a suitable serialization format
-2. Create a directory for all the files that will be bundled together in the Model catalog, together with the serialized model
+2. Create a directory for all the files that will be bundled together in the Model Catalog, together with the serialized model
 3. Specify some metadata
 4. Customize the code in the file score.py
 5. Save all the bundle to the Model Catalog
@@ -29,7 +29,7 @@ These are the steps we need to take care of:
 
 In the next notes we will follow the NB example for which we have provided a link.
 
-###  Save the trained model
+###  1. Save the trained model
 
 The model has been trained with the code
 
