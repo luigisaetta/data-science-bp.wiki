@@ -90,3 +90,15 @@ data_science_env=True
 ```
 
 Then, ADS has identified the environment from the Notebook. If we have created a custom conda environment, we need to publish it to the Object Storage and specify his pat.
+
+We have also passed, as parameters, the X-test, y_test (as numpy array). In this way, ADS can automatically infer the schema for the input and output of the model and publish it in the Model Catalog.
+
+We have also copied the model pickle file to the PATH_ARTEFACT directory. In addition, calling 
+
+```
+artifact.reload
+```
+
+we will publish the model serialization format as a metadata.
+
+
