@@ -108,18 +108,23 @@ In the call to the
 ```
 prepare_generic_model
 ```
- we can add some metadata. For example, we have specified that the use-case is a Regression one. It is also possible to create and specify some custom metadata.
+we can add some metadata. For example, we have specified that the use-case is a Regression one, with the parameter
+
+```
+use_case_type=UseCaseType.REGRESSION
+```
+It is also possible to create and specify some custom metadata.
 
 ### Customize the code in **score.py**
 
 We normally need to add some customizations to the behaviour of the REST service. Therefore, we need to add some code.
-TO do that, we need to modify the file score.py that is generated in the "model-files" directory. The best thing is to do again in a Notebook cell. A good starting point could be the code we have provided in the example.
+To do that, we need to modify the file **score.py** that is generated in the "model-files" directory. The best thing is to do again in a Notebook cell. A good starting point could be the code we have provided in the example.
 
 Normally, you want to add:
 * logging, in order to be able if some wrong values are provide as input, when the model is in production as a REST service
 * pre-processing of the input data; For example, scaling, or coding in case of categorical features
 
-Remember, that before calling the predict functio, you must execute on the input the same transformation done on the training set, exactly with the same steps.
+Remember, that before calling the **predict** function, you must execute on the input the same transformation done on the training set, exactly with the same steps.
 In the example, it is assumed that these trasformations will be done on the data from the client, before sending the data to the REST service, and therefore are not needed.
 
 Guidelines:
