@@ -52,6 +52,17 @@ Pickle format is suitable in this case, since we have used XGBoost. The library 
 For example, if you're using **Keras** (TF2) you should use the Keras native format.
 Another option would be to use **ONNX**.
 
+### 2. Create a directory where to save all "the bundled files"
+
+```
+PATH_ARTEFACT = f"./model-files"
+
+if not os.path.exists(PATH_ARTEFACT):
+    os.mkdir(PATH_ARTEFACT)
+```
+
+The directory (called model-files) is created inside the directory containing or Notebook
+
 
 
 
