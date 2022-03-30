@@ -39,13 +39,16 @@ model = xgb.XGBRegressor(**tuner.best_params)
 model.fit(X_train, y_train)
 ```
 
-We can then save it as a pickle file using:
+We can then save it, as a pickle, file using:
 
 ```
 MODEL_FILE_NAME = "model.pkl"
 
 pickle.dump(model, open(MODEL_FILE_NAME, "wb"))
 ```
+
+Pickle format is suitable in this case, since we have used XGBoost. The library and the code used for the serialization needs to be carefully chosen taking into account the ML framework used to develop the model. For example, if you're using Keras (TF2) you should use the Keras native format.
+Another option would be to use ONNX.
 
 
 
