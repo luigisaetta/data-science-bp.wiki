@@ -130,12 +130,13 @@ In the example, it is assumed that these transformations will be done on the dat
 **Guidelines**:
 * write the needed code in the load_model function, to load the model from the serialized format. The code needed depends on the serialization format
 * transform the input from the JSON sent on the wire to a numpy array; See the example
-* eventually apply pre-processing in the provided function
-* all all the logging; Eventually you can disable some logging after all the tests
+* eventually apply pre-processing in the provided function (pre_inference)
+* add all the logging; Eventually you can disable some logging after all the tests
 * test the code in the Notebook before saving to the Model Catalog; Again, see the example
 
 ### 6. Save all the bundle to the Model Catalog
 
+It can be done using the following code, again based on ADS:
 ```
 compartment_id = os.environ['NB_SESSION_COMPARTMENT_OCID']
 project_id = os.environ['PROJECT_OCID']
