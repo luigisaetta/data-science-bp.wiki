@@ -159,3 +159,11 @@ ignore_pending_changes=False
 ```
 
 If there are pending changes, you'll be warned.
+
+### 7. Deploy the model as a REST service
+
+This step can be done in two ways:
+* using Python code, based on ADS functionalities
+* using the Cloud UI, from the Model Catalog section
+
+we will add some details in another Wiki page.
