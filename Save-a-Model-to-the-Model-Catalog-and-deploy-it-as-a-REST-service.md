@@ -90,7 +90,7 @@ In the example, we have used one of the conda environment provided by OCI Data S
 data_science_env=True
 ```
 
-Then, ADS has identified the environment from the Notebook. If we created a custom conda environment, we need to publish it to the Object Storage and specify his pat.
+Then, ADS has identified the environment from the Notebook. If we had created a custom conda environment, we would have had to publish it to the Object Storage and specify his path.
 
 We have also passed, as parameters, the X-test, y_test (as numpy array). In this way, ADS can automatically infer the schema for the input and output of the model and publish it in the Model Catalog.
 
