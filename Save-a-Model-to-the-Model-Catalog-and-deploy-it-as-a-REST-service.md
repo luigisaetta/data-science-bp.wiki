@@ -8,7 +8,7 @@ In this Wiki page we will explore two nice features of **OCI Data Science**:
 
 ### A complete example.
 
-A complete example is in the NoteBook [here](https://github.com/luigisaetta/data-science-bp/blob/main/california_housing_model_deployment.ipynb)
+A complete example is in this [NoteBook](https://github.com/luigisaetta/data-science-bp/blob/main/california_housing_model_deployment.ipynb)
 
 In the Notebook we train a model on the California Housing Dataset, taken from sklearn.
 After having serialized the model, it is saved as a pickle file and we then follow all the steps needed to 
