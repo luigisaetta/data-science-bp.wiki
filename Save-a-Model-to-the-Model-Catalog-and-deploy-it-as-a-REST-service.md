@@ -63,7 +63,7 @@ if not os.path.exists(PATH_ARTEFACT):
     os.mkdir(PATH_ARTEFACT)
 ```
 
-The directory (called model-files) is created inside the directory containing or Notebook
+The directory (called model-files) is created inside the directory containing our Notebook
 
 ### 3. "Prepare" the bundle
 
