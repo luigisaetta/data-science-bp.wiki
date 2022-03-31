@@ -14,7 +14,7 @@ In the Notebook we train a model on the [California Housing Dataset](https://sci
 
 After having serialized the model, it is saved as a pickle file and we then follow all the steps needed to: 
 * prepare some files that will be bundled, in the Model catalog, together the model
-* add some metadata (the "slug" that identifies the conda environment used to develop the model
+* add some metadata (ml task, the "slug" identifying the conda env)
 * add the input and output schema
 * add some custom steps (logging, some check on the input values), to show how the REST service can be customized
 
