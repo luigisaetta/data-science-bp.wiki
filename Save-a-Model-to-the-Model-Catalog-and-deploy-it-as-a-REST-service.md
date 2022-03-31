@@ -10,7 +10,7 @@ In this Wiki page we will explore two nice features of **OCI Data Science**:
 
 A complete example is in this [NoteBook](https://github.com/luigisaetta/data-science-bp/blob/main/california_housing_model_deployment.ipynb).
 
-In the Notebook we train a model on the California Housing Dataset, taken from sklearn.
+In the Notebook we train a model on the [California Housing Dataset](https://scikit-learn.org/stable/datasets/real_world.html#california-housing-dataset), taken from sklearn.
 After having serialized the model, it is saved as a pickle file and we then follow all the steps needed to 
 * prepare some files that will be bundled, in the Model catalog, together the model
 * add some metadata (the "slug" that identifies the conda environment used to develop the model
