@@ -122,8 +122,9 @@ We normally need to add some customizations to the behaviour of the REST service
 To do that, we need to modify the file **score.py** that is generated in the "model-files" directory. The best thing is to do again in a Notebook cell. A good starting point could be the code we have provided in the example.
 
 Normally, you want to add:
-* logging, in order to be able if some wrong values are provide as input, when the model is in production as a REST service
+* logging, in order to be able to see what has happened, if some wrong values are provided as input, when the model is in production as a REST service
 * pre-processing of the input data; For example, scaling, or coding in case of categorical features
+* post processing, if needed
 
 Remember, that before calling the **predict** function, you must execute on the input the same transformations done on the training set, exactly with the same steps.
 In the example, it is assumed that these transformations will be done on the data from the client, before sending the data to the REST service, and therefore are not needed.
