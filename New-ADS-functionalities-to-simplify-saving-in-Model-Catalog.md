@@ -40,3 +40,6 @@ You can check that all the modification made to score.py are correctly working b
 # 2. verify
 print(xgb_model.verify(X_test[:10]))
 ```
+
+### Complete example
+The complete example is [here](https://github.com/luigisaetta/data-science-bp/blob/main/deploy_cal_housing_new_ads.ipynb)
