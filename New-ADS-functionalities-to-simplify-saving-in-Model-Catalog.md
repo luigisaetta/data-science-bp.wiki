@@ -21,3 +21,17 @@ set_auth(auth='resource_principal')
 
 xgb_model = XGBoostModel(estimator=model, artifact_dir= PATH_ARTEFACT)
 ```
+
+Then you can prepare all the artefacts:
+```
+# 1. prepare
+xgb_model.prepare(
+    inference_conda_env="generalml_p37_cpu_v1",
+    training_conda_env="generalml_p37_cpu_v1",
+    use_case_type=UseCaseType.REGRESSION,
+    X_sample=X_test,
+    y_sample=y_test,
+    force_overwrite=True
+)
+```
+
