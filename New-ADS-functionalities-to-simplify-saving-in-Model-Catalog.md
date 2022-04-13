@@ -41,5 +41,24 @@ You can check that all the modification made to score.py are correctly working b
 print(xgb_model.verify(X_test[:10]))
 ```
 
+You can save the model to the catalog:
+```
+# 4. after all needed changes to score.py you can save to model catalog
+model_id = xgb_model.save(display_name = "cal_housing_new2", description = "new way of model deployment")
+```
+
+And, finally, deploy it as a REST service:
+```
+set_auth(auth='resource_principal')
+
+# needs to specify shape, log ids... (easier from the UI)
+xgb_model_deployment = xgb_model.deploy(display_name = "cal_xgb_deploy1",
+                                        deployment_instance_count=1,
+                                        deployment_instance_shape='VM.Standard2.2',
+                                        deployment_bandwidth_mbps=10,
+                                        # to attach logging to the REST service. OCID can be taken from UI
+                                        deployment_log_group_id="ocid1.loggroup.oc1.eu-frankfurt-1.amaaaaaangencdya63i3qhao4bjx754lb3m2jpekev5oc55p5ebjvykbtgya"
+```                                       )
+
 ### Complete example
 The complete example is [here](https://github.com/luigisaetta/data-science-bp/blob/main/deploy_cal_housing_new_ads.ipynb)
