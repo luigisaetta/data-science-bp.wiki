@@ -35,3 +35,8 @@ xgb_model.prepare(
 )
 ```
 
+You can check that all the modification made to score.py are correctly working before deploying the REST service
+```
+# 2. verify
+print(xgb_model.verify(X_test[:10]))
+```
