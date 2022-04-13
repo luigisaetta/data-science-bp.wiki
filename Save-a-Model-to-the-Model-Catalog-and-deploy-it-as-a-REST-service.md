@@ -1,5 +1,14 @@
 ## Save a model and deploy it as REST service
 
+### update (april 2022)
+IN april 2022 a new ADS version (2.5.9) has been released, with functionalities that enable to simplify the saving to the Model Catalog and deploy as REST service.
+
+see: https://blogs.oracle.com/ai-and-datascience/post/serialization-model-classes
+
+I have developed a new demo:
+* https://github.com/luigisaetta/data-science-bp/blob/main/train_california_housing_simplified.ipynb
+* https://github.com/luigisaetta/data-science-bp/blob/main/deploy_cal_housing_new_ads.ipynb
+
 ### Introduction
 
 In this Wiki page we will explore two nice features of **OCI Data Science**:
