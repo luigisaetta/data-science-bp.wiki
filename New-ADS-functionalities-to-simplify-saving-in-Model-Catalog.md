@@ -22,7 +22,7 @@ set_auth(auth='resource_principal')
 xgb_model = XGBoostModel(estimator=model, artifact_dir= PATH_ARTEFACT)
 ```
 
-Then you can prepare all the artefacts:
+Then you can ***prepare*** all the artefacts:
 ```
 # 1. prepare
 xgb_model.prepare(
