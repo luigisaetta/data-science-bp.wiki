@@ -58,7 +58,8 @@ xgb_model_deployment = xgb_model.deploy(display_name = "cal_xgb_deploy1",
                                         deployment_bandwidth_mbps=10,
                                         # to attach logging to the REST service. OCID can be taken from UI
                                         deployment_log_group_id="ocid1.loggroup.oc1.eu-frankfurt-1.amaaaaaangencdya63i3qhao4bjx754lb3m2jpekev5oc55p5ebjvykbtgya"
-```                                       )
+                                       )
+```
 
 ### Complete example
 The complete example is [here](https://github.com/luigisaetta/data-science-bp/blob/main/deploy_cal_housing_new_ads.ipynb)
