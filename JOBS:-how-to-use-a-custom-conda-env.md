@@ -15,9 +15,9 @@ oci://custom_conda_envs@frqap2zhtzbe/conda_environments/cpu/generalml_p37_cpu_v1
 In a JOBS to use that custom published conda env you need to specify these 5 env variables:
 
 * CONDA_ENV_TYPE: published
-* CONDA_ENV_REGION: <your region>, for example eu-frankfurt-1
-* CONDA_ENV_NAMESPACE: <namespace from Object Storage>
-* CONDA_ENV_BUCKET: <bucket name>
-* CONDA_ENV_OBJECT_NAME: <part of url from conda_environments till the end>, e.g.: conda_environments/cpu/generalml_p37_cpu_v1_adsnew/1.0/generalml_p37_cpu_v1_adsnewv1_0
+* CONDA_ENV_REGION: your region, for example eu-frankfurt-1
+* CONDA_ENV_NAMESPACE: namespace from Object Storage
+* CONDA_ENV_BUCKET: bucket name
+* CONDA_ENV_OBJECT_NAME: part of url from conda_environments till the end, e.g.: conda_environments/cpu/generalml_p37_cpu_v1_adsnew/1.0/generalml_p37_cpu_v1_adsnewv1_0
 
 
